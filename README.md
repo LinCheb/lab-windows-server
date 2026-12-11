@@ -1,7 +1,7 @@
 # 🖥️ Lab Windows Server – Active Directory, DNS, DHCP & partages sécurisés
 
 > Lab réalisé dans le cadre de ma formation Administratrice Systèmes & Réseaux.
-> Objectif : monter une infrastructure Windows Server **centralisée et redondante**, de A à Z.
+> Objectif : monter une infrastructure Windows Server **centralisée et redondante**.
 
 ![Arborescence des partages](captures/00-schema.png)
 *📸 Schéma de l'arborescence du volume Z: et des droits d'accès*
